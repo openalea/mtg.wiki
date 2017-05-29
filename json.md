@@ -20,4 +20,21 @@ First, we focus on two applications: phenotyping and simulation of Graminae.
 
 ## Structure
 
+Raw data-strcucture representing the MTG:
+* parent: {vid: vid} the vertex parent of each vertex. -1 when no parent or erase it.
+* complex: {vid: vid} the vertex *complex* of each vertex. For instance, the complex of an axis is its plant that contains it.
+* children (optional): {vid: [vid]}. The list of child of a given vertex
+* components (optional): {vid: [vid]}. Components of a complex is a list of vertices that belong to a complex (eg axes of a given plant).
+
+* vertices: [vid]. Define the list of all my vertex.
+* scales (optional): {vid: int}. The scale id associated to each vertex.
+
+## Internal Properties
+Internal properties are associated with the graph structure. 
+In our case, the type of these properties are the following: 
+* **label**: string. Label of each vertex. The label will describe both the type of element (leaf, stem, plant), plus an index that can represent some information. The label can be associated with an ontology in the metadata field *module*.
+* **edge-type**: the type of edge that connect an id to its parent (or complex). Edge_type belongs to *+*, *<* or */*.
+
+## External Properties
+
 ## Thesaurus
