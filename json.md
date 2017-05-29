@@ -33,8 +33,14 @@ Raw data-strcucture representing the MTG:
 Internal properties are associated with the graph structure. 
 In our case, the type of these properties are the following: 
 * **label**: string. Label of each vertex. The label will describe both the type of element (leaf, stem, plant), plus an index that can represent some information. The label can be associated with an ontology in the metadata field *module*.
-* **edge-type**: the type of edge that connect an id to its parent (or complex). Edge_type belongs to *+*, *<* or */*.
+* **edge-type**: the type of edge that connect an id to its parent (or complex). Edge_type belongs to *<* (successor), *+* (ramification), or */* (decomposition).
 
 ## External Properties
 
+External properties are defined for a set of vertices. Some properties are related to an ontology defined in the *metadata*
+in *property-definitions*.
+
+Some property names need to be common to be shares. Standardized properties are defined in the thesaurus.
+
+Main property is the geometry. It is defined at list by a polyline (2 or 3D).
 ## Thesaurus
